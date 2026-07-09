@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fffaf0;
+  color: #111111;
+}
+
+::selection {
+  background: #c9a227;
+  color: #111111;
+}
+
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-polriGold focus:ring-offset-2;
+}

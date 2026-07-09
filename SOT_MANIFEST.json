@@ -1,0 +1,15 @@
+{
+  "project": "Website Portal Klinik Pratama Sespim Polri",
+  "type": "SOT-driven front-end package",
+  "stack": ["Next.js", "Tailwind CSS", "TypeScript"],
+  "entry_docs": [
+    "SOT.md",
+    "CODEX_EXECUTION_PROMPT.md",
+    "README.md",
+    "IMPLEMENTATION_STATUS.md"
+  ],
+  "source_document": "source/Profil Website Klinik pratama Sespim Polri.docx",
+  "status_file": "data/implementation-status.json",
+  "approval_gate": true,
+  "current_phase": "Phase 6 — Final Review & Handover"
+}

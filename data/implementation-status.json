@@ -1,0 +1,102 @@
+{
+  "project": "Website Portal Klinik Pratama Sespim Polri",
+  "sot_version": "0.1.0",
+  "current_status": "All phases approved; project front-end successfully handed over",
+  "phases": [
+    {
+      "id": "phase-0",
+      "name": "SOT & Requirement Lock",
+      "status": "Approved",
+      "needs_approval": false,
+      "items": [
+        { "task": "SOT awal disusun", "status": "Done" },
+        { "task": "Sitemap disusun", "status": "Done" },
+        { "task": "Style Polri theme ditetapkan", "status": "Done" },
+        { "task": "Struktur halaman ditetapkan", "status": "Done" }
+      ]
+    },
+    {
+      "id": "phase-1",
+      "name": "UI Foundation & Design System",
+      "status": "Approved",
+      "needs_approval": false,
+      "items": [
+        { "task": "Setup Next.js", "status": "Done" },
+        { "task": "Setup Tailwind CSS", "status": "Done" },
+        { "task": "Color token Polri", "status": "Done" },
+        { "task": "Global layout", "status": "Done" },
+        { "task": "Reusable components", "status": "Done" }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "name": "Static Page Development",
+      "status": "Approved",
+      "needs_approval": false,
+      "items": [
+        { "task": "Home", "status": "Done" },
+        { "task": "Profil", "status": "Done" },
+        { "task": "Fasilitas", "status": "Done" },
+        { "task": "Kegiatan", "status": "Done" },
+        { "task": "Pelayanan", "status": "Done" },
+        { "task": "Informasi", "status": "Done" },
+        { "task": "Kontak", "status": "Done" },
+        { "task": "Antrian", "status": "Done" }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "name": "Service Detail Pages",
+      "status": "Approved",
+      "needs_approval": false,
+      "items": [
+        { "task": "Poli Umum", "status": "Done" },
+        { "task": "Poli Gigi", "status": "Done" },
+        { "task": "Poli KIA", "status": "Done" },
+        { "task": "Poli Dinas", "status": "Done" },
+        { "task": "Tindakan Medis Dasar", "status": "Done" },
+        { "task": "UGD", "status": "Done" },
+        { "task": "Farmasi", "status": "Done" },
+        { "task": "Rujukan", "status": "Done" }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "name": "Responsive & UX Refinement",
+      "status": "Approved",
+      "needs_approval": false,
+      "items": [
+        { "task": "Mobile responsive", "status": "Done" },
+        { "task": "Tablet responsive", "status": "Done" },
+        { "task": "Desktop refinement", "status": "Done" },
+        { "task": "UX review", "status": "Done" }
+      ]
+    },
+    {
+      "id": "phase-5",
+      "name": "Antrian Front-End Prototype",
+      "status": "Approved",
+      "needs_approval": false,
+      "items": [
+        { "task": "Form daftar antrian", "status": "Done" },
+        { "task": "Validasi input", "status": "Done" },
+        { "task": "Halaman berhasil", "status": "Done" },
+        { "task": "Cek status antrian", "status": "Done" },
+        { "task": "Dummy queue number", "status": "Done" }
+      ]
+    },
+    {
+      "id": "phase-6",
+      "name": "Final Review & Handover",
+      "status": "Approved",
+      "needs_approval": false,
+      "items": [
+        { "task": "Final UI review", "status": "Done" },
+        { "task": "Link checking", "status": "Done" },
+        { "task": "Responsive checking", "status": "Done" },
+        { "task": "Documentation", "status": "Done" },
+        { "task": "Handover", "status": "Done" }
+      ]
+    }
+  ]
+}
